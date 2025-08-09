@@ -1,5 +1,3 @@
-# Issue_2279
-
 ## Branch Strategy
 ```mermaid
 graph TD
