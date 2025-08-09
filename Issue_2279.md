@@ -1,4 +1,4 @@
-## Branch Strategy
+# Branch Strategy
 ```mermaid
 graph TD
     %% Node Definition
@@ -35,3 +35,17 @@ graph TD
     F -- Pull Request --> G
     G -- Merge --> A
 ```
+
+---
+
+# Milestones
+## 01_test
+- Write test code for the `PDAG` class `copy` method.
+- Write test code for the `PDAG` class`__eq__` method.
+
+## 02_logic
+- Implement the `copy` method for the `PDAG` class.
+- Implement the `__eq__` method for the `PDAG` class
+
+## 03_refactor
+- Code refactoring.
