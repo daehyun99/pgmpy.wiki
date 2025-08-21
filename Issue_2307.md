@@ -27,3 +27,12 @@
 - [ ] 코드 리팩토링
 - [ ] 코드 정리
 - [ ] PR 생성하기
+
+---
+### 모델 별 `edge` 메서드 비교
+| graph | parameter | add a single edge method | add multiple edges method |
+| --- | --- | --- | --- |
+| DAG | edges | `add_edge` | `add_edges_from` |
+| PDAG | | - | `add_directed_edges`, `add_undirected_edges`|
+| ADMG | | - | `add_directed_edges`, `add_bidirected_edges`|
+
