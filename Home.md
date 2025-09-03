@@ -10,10 +10,14 @@
 ## 개발 중 고려해야 할 것.
 - Test 코드 수정은 최소화하기.
 
+- 빠른 테스트 코드 실행
+```sh
+pytest pgmpy/tests/ --ignore=pgmpy/tests/test_estimators/test_expert.py
+```
 
 ## 커밋 전에 고려해야 할 것. 
 - 테스트 코드 실행
-```py
+```sh
 pytest -rP pgmpy/tests/test_base/test_DAG.py
 ```
 
