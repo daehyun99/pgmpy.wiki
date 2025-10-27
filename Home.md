@@ -1,2 +1,3 @@
-- [`CoreGraph`'s_method_list](https://github.com/daehyun99/pgmpy/wiki/CoreGraph's_method_list(Updated))
+- [`_CoreGraph`'s_method_list](https://github.com/daehyun99/pgmpy/wiki/CoreGraph's_method_list(Updated))
 - [`_GraphAlgorithmMixin`'s_method_list](https://github.com/daehyun99/pgmpy/wiki/_GraphAlgorithmMixin's_method_list(Updated))
+- [`SampleGraph`](https://github.com/daehyun99/pgmpy/wiki/SampleGraph)
