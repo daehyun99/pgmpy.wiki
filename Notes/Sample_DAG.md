@@ -1,13 +1,19 @@
+- path: `pgmpy/base/SampleGraph.py`
+- Sample graph class for developing the `_CoreGraph` class
+
+## 1. SampleDAG
+### 1-1. spec:
+- Single edge possible between two nodes.
+- Only directed edges can be added.
+
+### 1-2. sample class code:
 ```py
 from typing import Hashable, Iterable, Optional
 
-from pgmpy.base import CoreGraph
+from pgmpy.base import _CoreGraph
 
 
-class SAMPLE_DAG(CoreGraph):
-    ALLOWED_EDGES = {">", "-"}
-    IS_DIRECTED = True
-    IS_MULTIGRAPH = False
+class SampleDAG(_CoreGraph):
 
     def __init__(
         self,
@@ -18,8 +24,24 @@ class SAMPLE_DAG(CoreGraph):
         roles=None,
     ):
         super().__init__(ebunch)
+```
 
-    def _graph_type_marker(self):
-        return "bad"
+## 2. SampleADMG
+### 2-1.spec:
+- Multiple edges possible between two nodes.
+- directed, bidirected edges can be added.
+
+### 2-2. sample class code:
+```py
+
+```
+
+## 3. SamplePDAG
+### 3-1. spec:
+- Single edge possible between two nodes.
+- directed, undirected edges can be added.
+
+### 3-2. sample class code:
+```py
 
 ```
