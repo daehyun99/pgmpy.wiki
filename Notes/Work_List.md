@@ -54,3 +54,6 @@ graph2_1.edges(data=True)
 
 ## 3. Test Granularization
 - Test Granularization
+
+## 4. Add test code for `key` parameter of `add_edge()`
+- Add test code for `key` parameter of `add_edge()`
