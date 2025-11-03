@@ -57,3 +57,6 @@ graph2_1.edges(data=True)
 
 ## 4. Add test code for `key` parameter of `add_edge()`
 - Add test code for `key` parameter of `add_edge()`
+
+## 5. Update comments.
+- EdgeView
