@@ -1,6 +1,6 @@
 ## 1. Abstract
 - It is the base class for all graph models in pgmpy.
-- It inherits from `nx.MultiGraph`, `_GraphAlgorithmMixin`, and `_GraphRolesMixin`, and can use all methods defined in those classes.
+- It inherits from `nx.MultiDiGraph`, `_GraphAlgorithmMixin`, and `_GraphRolesMixin`, and can use all methods defined in those classes.
 - It converts edge and node-related methods (e.g., `add_node`, `add_edge`, ...) defined in `networkx` into a usable form in `pgmpy` (if changes are necessary).
 - It manages and takes responsibility for the `networkx` library dependency.
 - In this project, it will be developed so that `pgmpy`'s graph models can have common edge-related functionalities.
