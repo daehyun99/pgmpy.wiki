@@ -13,6 +13,7 @@
 ```sh
 pytest pgmpy/tests/ --ignore=pgmpy/tests/test_estimators/test_expert.py
 ```
+- Write the comment based on [numpydoc](https://numpydoc.readthedocs.io/en/latest/format.html#overview)
 
 ## 2. Things to consider before commit.
 - Run test code
