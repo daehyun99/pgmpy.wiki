@@ -1,4 +1,3 @@
-
 - init Class's API
 ### `FunctionalBayesianNetwork`
 
@@ -27,6 +26,7 @@
 
 ### `MaximumLikelihoodEstimator`
 | Method | Hyperparameters | Input | Return |
+| - | - | - | - |
 | `get_parameters()` | - | - | - |
 | `estimate_cpd(node, weighted, batch_size)` | - | - | - |
 
